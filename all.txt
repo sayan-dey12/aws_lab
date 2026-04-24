@@ -1,0 +1,92 @@
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install nginx
+nginx -v
+//now confirm the path /var/www/html
+cd ../..
+cd var
+ls
+cd www
+ls
+sudo chmod 777 html
+//then from sftp window upload the files 
+
+
+
+git clone https://github.com/sudip7407 /Repo1.git 
+
+git init 
+git add .  
+git status  
+git config --global user.email 
+git config --global user.name 
+git commit -m “Done” 
+git remote add origin
+git push -u origin master 
+
+git config --global --list
+
+
+
+
+
+apt-get update
+apt-get install -y nginx
+systemctl start nginx
+systemctl enable nginx
+apt-get install -y git
+curl -SL https://deb.nodesource.com/setup_16.x|sudo -E bash -
+apt-get install -y nodejs
+git clone http://github.com/sudip7407/Repo2.git
+cd Repo2
+npm install
+node index.js
+
+
+
+
+
+#!/bin/bash
+apt-get update
+apt-get install -y nginx
+systemctl start nginx
+systemctl enable nginx
+apt-get install -y git
+curl -SL https://deb.nodesource.com/setup_16.x|sudo -E bash -
+apt-get install -y nodejs
+git clone http://github.com/sudip7407/Repo2.git
+cd Repo2
+npm install
+node index.js
+
+
+
+cd /
+pwd
+cd etc/nginx/sites-available
+ls
+sudo nano default
+//comment previous location , add new location
+sudo systemctl restart nginx
+
+
+location /  {
+        proxy_pass http://localhost:4000;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+delete steps: auto scaling group -> load balancer -> target group -> template -> instances
+
+sudo nano infy.sh 
+sudo chmod +x infy.sh 
+sh infy.sh 
+
+#!/bin/bash 
+while(true) 
+do 
+	echo "Inside loop" 
+done 
